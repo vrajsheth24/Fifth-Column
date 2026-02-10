@@ -1,0 +1,836 @@
+<!doctype html>
+<html class="no-js" lang="">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+    <link rel="icon" href="assets/img/fifth-column/favicon.jpg" sizes="32x32">
+
+    <title>Fifth Column</title>
+    <link rel="stylesheet" href="assets/css/bootstrap/bootstrap.min.css">
+    <link href="assets/css/plugins.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body class="v-light dsn-ajax">
+
+    <!-- <div class="page-loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <img src="assets/img/fifth-column/logo.png">
+            </div>
+            <a href="#" class="loader-btn">Open Webiste</a>
+        </div>
+    </div> -->
+
+    <div id="dsn_preloader" class="preloader">
+
+        <div class="logo-box v-middle">
+            <h3 class="title text-upper"><img src="assets/img/fifth-column/preloader-img.png" class=""
+                    alt="fifth column"></h3>
+        </div>
+
+        <div class="bg-load background-section d-flex align-items-end dsn-bg-pattern bg-offset ">
+            <svg class="dsn-separator-bottom dsn-icon-assistant-color" width="100%" height="100%" viewbox="0 0 100 10"
+                preserveaspectratio="none">
+                <path class="path-anim separator__path" data-dsn-to="M 0 0 C 40 0 55 0 100 0 L 0 0 Z"
+                    vector-effect="non-scaling-stroke" d="M 0 0 C 40 16 75 10 100 0 L 0 0 Z"></path>
+            </svg>
+        </div>
+
+    </div>
+
+    <svg width="0" height="0" class="p-absolute hidden">
+        <defs>
+            <filter id="buttonFilter">
+                <fegaussianblur in="SourceGraphic" stddeviation="5" result="blur">
+                </fegaussianblur>
+                <fecolormatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 19 -9"
+                    result="buttonFilter"></fecolormatrix>
+                <fecomposite in="SourceGraphic" in2="buttonFilter" operator="atop">
+                </fecomposite>
+                <feblend in="SourceGraphic" in2="buttonFilter"></feblend>
+            </filter>
+        </defs>
+    </svg>
+
+    <main id="main_root" class="main-root">
+
+        <!-- ========== Menu ========== -->
+        <header id="site_menu_header" class="pos-rel">
+            <div class="container">
+                <div class="site-header filter-none">
+                    <div class="main-logo">
+                        <a href="index.html" class="custom-logo-link main-brand " rel="home" aria-current="page">
+                            <img src="assets/img/fifth-column/logo.png" class="custom-logo logo-light"
+                                alt="fifth column">
+                            <img src="assets/img/fifth-column/logo.png" class="custom-logo logo-dark"
+                                alt="fifth column">
+                        </a>
+                    </div>
+                    <nav class="main-navigation ">
+                        <div class="menu-cover-title header-container dsn-container">MENU</div>
+                        <ul id="" class="primary-nav h2">
+                            <!-- <li class="nav-item ">
+                                <a title="Home" href="index.html">
+                                    <span class="overflow">Home</span>
+                                </a>
+                            </li> -->
+                            <li class="nav-item ">
+                                <a title="Studio" href="javascript:void(0)">
+                                    <span class="overflow">Studio</span>
+                                </a>
+                            </li>
+                            <!-- <li class="nav-item ">
+                                <a title="Process" href="process.html">
+                                    <span class="overflow">Process</span>
+                                </a>
+                            </li> -->
+                            <li class="nav-item has-sub-menu">
+                                <a title="Works" href="work.html">
+                                    <span class="overflow">Works</span>
+                                </a>
+                            </li>
+                            <li class="nav-item ">
+                                <a title="Contact" href="contact.html">
+                                    <span class="overflow">Contact</span>
+                                </a>
+                            </li>
+                        </ul>
+
+                    </nav>
+                    <div id="navbar_toggle" class="navbar-toggle">
+                        <div class="toggle-icon">
+                            <div class="toggle-line"></div>
+                            <div class="toggle-line"></div>
+                            <div class="toggle-line"></div>
+                        </div>
+                        <div class="toggle-text">
+                            <div class="text-menu">Menu</div>
+                            <div class="text-open">Open</div>
+                            <div class="text-close">Close</div>
+                        </div>
+                    </div>
+                    <div class="bg-load background-main"></div>
+
+                    <svg width="100%" height="100%" viewbox="0 0 100 100" preserveaspectratio="none"
+                        class="bg-load dsn-svg-transition">
+                        <path vector-effect="non-scaling-stroke" d="M 0 100 V 100 Q 50 100 100 100 V 100 z"></path>
+                    </svg>
+                </div>
+            </div>
+
+        </header>
+        <!-- ========== End Menu ========== -->
+
+        <div id="dsn-scrollbar">
+
+
+
+
+
+
+            <div id="page_wrapper" class="wrapper">
+
+
+                <!-- <section class="about-photography background-section pt-5 pb-80">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-5 ">
+                                <div class="img-box position-sticky top-0 vh-100 dsn-animate dsn-effect-right"
+                                    data-dsn-grid="move-up">
+                                    <img class="cover-bg-img" src="assets/img/fifth-column/about/about.jpg" alt="">
+                                </div>
+                            </div>
+
+                            <div class="col-lg-7 about-text">
+                                <h2 class="title-2">Fifth Column</h2>
+                                <h6 class="fs-1 lh-0 pb-3 fw-light">.&nbsp;.&nbsp;.</h6>
+
+                                <p class="mt-30 dsn-up">We still have faith in the primitive, tranquil, and eternal
+                                    power embodied within architecture itself. It can travel through time and resist
+                                    unrest and uncertainty. Architecture needs to address the context and respond to the
+                                    realistic problems of social, political and environmental parameters. However, after
+                                    solving all the problems, architecture needs to eventually retain its capacity of
+                                    going beyond the constraints of reality, to reclaim its raison d'être, that is, to
+                                    soothe our body and soul. Architecture is a medium to closely connect ourselves
+                                    physically, mentally and emotionally with the world we live in. In our view, this is
+                                    the courage as well as the ultimate responsibility that architecture should have.
+                                </p>
+
+                                <p class="mt-30 dsn-up">Since the establishment of Vector Architects in 2008, among the
+                                    miscellaneous clues in architecture, we focus intensely on the issues of Site,
+                                    Light, and Making during the 17 years of practice.</p>
+
+                                <p class="mt-30 dsn-up">Architecture takes root in a site, and the site makes
+                                    architecture real. We believe every site, whether it sits in a natural landscape or
+                                    an urban context, must possess certain energies with its own existence. These
+                                    energies could be uncovered from its landscape, or from its inhabitants and their
+                                    behaviors. The architecture’s mission is to orchestrate such energies through
+                                    precise spatial tactics so that unique perceptions and ways of life can be shaped.
+                                    It is like dropping a piece of rock in the water, generating undulating ripples,
+                                    hence we feel the water flows. In this respect, a piece of architecture is no longer
+                                    an independent object, but a medium to connect for things and to reveal.</p>
+                                <p class="mt-30 dsn-up">Natural light, while illuminating the fixed, tangible materials
+                                    and boundaries of space, simultaneously dissolves their physical limitations. Light
+                                    imparts suffused and indescribable emotions and lends ambience to space. As the sun
+                                    moves along its trajectory throughout the day within the shifting conditions of
+                                    weather and seasons, the evoked intangible quality also changes, implying the
+                                    sentiment of space and the rhythm of life. In architecture, light is a phenomenon
+                                    for our eyes to observe, and an aura in which to immerse our body and soul.</p>
+
+
+
+                            </div>
+                        </div>
+                    </div>
+                </section> -->
+
+
+
+                <section class="dsn-style-list background-section section-padding pt-70">
+                    <div class="container">
+
+
+                        <div class="dsn-posts row">
+                            <article
+                                class="col-lg-12 dsn-item-post over-hidden p-relative box-hover-image w-100 dsn-up">
+
+                                <div class="row">
+
+
+
+                                    <div class="col-xl-4 box-img">
+                                        <img class="" src="assets/img/fifth-column/team/Abhay-Panchasara.jpg" alt="">
+                                        <!-- <div class="text-center pt-3">
+                                            <h3 class="text-upper"><a href="#" class="effect-ajax">Abhay
+                                                    Panchasara</a></h3>
+                                        </div> -->
+                                    </div>
+
+                                    <div class=" col-xl-8 post-content p-relative z-index-1 d-flex flex-column">
+                                        <div>
+                                            <h3 class="text-upper mb-0"><a href="#" class="effect-ajax">Abhay
+                                                    Panchasara</a></h3>
+                                        </div>
+                                        <div class="post-title-info h-100 d-flex flex-column justify-content-between">
+                                            <div class="article-meta mb-10">
+                                                <span class="clip">Founder</span>
+                                                <div class="dot"></div>
+                                                <span class="clip">Principal Architect</span>
+                                            </div>
+
+
+                                            <div class="p-relative founder-section">
+                                                <!-- <h3 class="text-upper"><a href="#" class="effect-ajax">Abhay
+                                                        Panchasara</a></h3> -->
+                                                <p class="mt-10">Abhay is a practising architect and founder at Fifth
+                                                    Column. He holds a Bachelor’s degree from the School of
+                                                    Architecture, CEPT University, Ahmedabad and a Masterclass
+                                                    certification from the Dessau Institute of Architecture (DIA),
+                                                    Bauhaus, Germany. Abhay’s keen interest in travelling and the
+                                                    knowledge and hands-on processes of making led him to pursue
+                                                    Architecture as a profession. </p>
+                                                <p class="mt-10">In 2009, he was awarded the Ermanno Piano Scholarship
+                                                    for interning at the Renzo Piano Building Workshop (RPBW) in Paris.
+                                                    His time at the RPBW played a pivotal role in shaping his approach
+                                                    to design and developing an acute sense of architectural detailing.
+                                                    In 2010, he was awarded the Kshitij Jain Jury’s Award by CEPT
+                                                    University for his academic design project of an ‘Ecohotel’. </p>
+                                                <p class="mt-10">With an experience of over a decade in the field, Abhay
+                                                    has worked on a diverse scale of projects spanning multiple
+                                                    geographical, climatic, socio-economic and cultural contexts. He has
+                                                    also led studio-based courses and design workshops as a Visting
+                                                    Faculty at the School of Environmental Design and Architecture
+                                                    (SEDA), Navrachana University from 2013-2017. </p>
+                                            </div>
+
+
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                            </article>
+
+                            <article
+                                class=" col-lg-12 dsn-item-post pt-70 over-hidden p-relative box-hover-image w-100 dsn-up">
+
+                                <div class="row">
+
+
+                                    <div class="col-xl-4 box-img">
+                                        <img class="" src="assets/img/fifth-column/team/ashna-patel.jpg" alt="">
+                                        <!-- <div class="text-center pt-3">
+                                            <h3 class="text-upper"><a href="#" class="effect-ajax">Ashna Patel</a>
+                                            </h3>
+                                        </div> -->
+                                    </div>
+                                    <div class="col-xl-8 post-content p-relative z-index-1 d-flex flex-column">
+                                        <div>
+                                                <h3 class="text-upper mb-0"><a href="#" class="effect-ajax">Ashna Patel</a>
+                                                </h3>
+                                            </div>
+                                        <div class="post-title-info h-100 d-flex flex-column justify-content-between">
+                                            <div class="article-meta mb-10">
+                                                <span class="clip">Co-founder</span>
+                                                <div class="dot"></div>
+                                                <span class="clip">Principal Architect</span>
+                                            </div>
+                                            
+
+                                            <div class="p-relative founder-section">
+                                                <!-- <h3 class="text-upper"><a href="#" class="effect-ajax">Ashna Patel</a>
+                                                </h3> -->
+
+                                                <p class="mt-10">Ashna is a practising architect, academic and
+                                                    co-founder at Fifth Column. She holds a Bachelor’s degree from the
+                                                    School of Architecture, CEPT University, Ahmedabad and an MA in
+                                                    International Architectural Regeneration and Development from Oxford
+                                                    Brookes University, UK. In 2016, Ashna was awarded the Santander
+                                                    Student Project Grant for curating an exhibition of regeneration
+                                                    proposals from her Postgraduate program at the World Heritage City
+                                                    of Évora, Portugal. In 2018, she was awarded the Sahapedia-UNESCO
+                                                    Fellowship for research in Intangible Cultural Heritage. Along with
+                                                    practice, she has a keen interest in academic research,
+                                                    particularly, tourism-led urban regeneration in historic cities and
+                                                    interpretation of traditional architecture for contemporary design.
+                                                </p>
+                                                <p class="mt-10">Ashna is currently pursuing her PhD in Architecture at
+                                                    CEPT University. She is also involved in managing the CEPT
+                                                    Conservation Site Schools Program at the Center for Heritage
+                                                    Conservation (CHC), CEPT Research and Development Foundation (CRDF).
+                                                    She has taught in the Masters in Conservation and Regeneration (MCR)
+                                                    program, Faculty of Architecture at CEPT University, Ahmedabad and
+                                                    the School of Environmental Design and Architecture (SEDA) at
+                                                    Navrachana University, Vadodara.</p>
+                                            </div>
+
+
+                                        </div>
+
+                                    </div>
+
+
+
+                                </div>
+
+                            </article>
+
+
+                        </div>
+                    </div>
+                </section>
+
+
+                <div class="nav-button pb-0">
+                    <div class="container">
+                        <div class="section-title d-flex flex-column">
+                            <div class="breadcrumbs mt-30">
+                                <h2 class="title-2 fs-5 text-uppercase">Team</h2>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div class="p-relative mb-section team-section">
+                    <div class="p-relative box-image-parallax dsn-style-cards">
+                        <div class="root-posts">
+
+
+                            <div class="container">
+                                <div class="row">
+                                    <div class="col-lg-8">
+                                        <h2 class="title-2 pb-70">Our team has expertise in sustainability,
+                                            urban planning and interior architecture that brings a unique perspective to
+                                            each project.</h2>
+
+                                    </div>
+                                </div>
+                                <div class="dsn-posts dsn-post-type-cards box-image-normal gy-5 row v-dark-head">
+
+
+                                    <article
+                                        class="col-lg-2 col-md-4 col-6 dsn-item-post grid-item over-hidden p-relative has-border-radius">
+
+                                        <div class="box-content">
+                                            <div class="w-100">
+                                                <div
+                                                    class="box-image w-100  over-hidden before-z-index dsn-swiper-parallax-transform p-relative">
+                                                    <img src="assets/img/fifth-column/team/1.jpg"
+                                                        class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                                </div>
+                                            </div>
+
+                                            <div
+                                                class="post-content pt-2 background-section z-index-1 d-flex flex-column">
+
+                                                <h4 class="text-black">Name Here</h4>
+                                                <p class="text-black-50">Designation</p>
+                                            </div>
+                                        </div>
+
+                                    </article>
+                                    <article
+                                        class="col-lg-2 col-md-4 col-6 dsn-item-post grid-item over-hidden p-relative has-border-radius ">
+
+                                        <div class="box-content">
+                                            <div class="w-100">
+                                                <div
+                                                    class="box-image w-100  over-hidden before-z-index dsn-swiper-parallax-transform p-relative">
+                                                    <img src="assets/img/fifth-column/team/2.jpg"
+                                                        class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                                </div>
+                                            </div>
+
+                                            <div
+                                                class="post-content pt-2 background-section z-index-1 d-flex flex-column">
+
+                                                <h4 class="text-black">Name Here</h4>
+                                                <p class="text-black-50">Designation</p>
+                                            </div>
+                                        </div>
+
+                                    </article>
+                                    <article
+                                        class="col-lg-2 col-md-4 col-6 dsn-item-post grid-item over-hidden p-relative has-border-radius ">
+
+                                        <div class="box-content">
+                                            <div class="w-100">
+                                                <div
+                                                    class="box-image w-100  over-hidden before-z-index dsn-swiper-parallax-transform p-relative">
+                                                    <img src="assets/img/fifth-column/team/3.jpg"
+                                                        class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                                </div>
+                                            </div>
+
+                                            <div
+                                                class="post-content pt-2 background-section z-index-1 d-flex flex-column">
+
+                                                <h4 class="text-black">Name Here</h4>
+                                                <p class="text-black-50">Designation</p>
+                                            </div>
+                                        </div>
+
+                                    </article>
+                                    <article
+                                        class="col-lg-2 col-md-4 col-6 dsn-item-post grid-item over-hidden p-relative has-border-radius ">
+
+                                        <div class="box-content">
+                                            <div class="w-100">
+                                                <div
+                                                    class="box-image w-100  over-hidden before-z-index dsn-swiper-parallax-transform p-relative">
+                                                    <img src="assets/img/fifth-column/team/4.jpg"
+                                                        class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                                </div>
+                                            </div>
+
+                                            <div
+                                                class="post-content pt-2 background-section z-index-1 d-flex flex-column">
+
+                                                <h4 class="text-black">Name Here</h4>
+                                                <p class="text-black-50">Designation</p>
+                                            </div>
+                                        </div>
+
+                                    </article>
+                                    <article
+                                        class="col-lg-2 col-md-4 col-6 dsn-item-post grid-item over-hidden p-relative has-border-radius ">
+
+                                        <div class="box-content">
+                                            <div class="w-100">
+                                                <div
+                                                    class="box-image w-100  over-hidden before-z-index dsn-swiper-parallax-transform p-relative">
+                                                    <img src="assets/img/fifth-column/team/5.jpg"
+                                                        class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                                </div>
+                                            </div>
+
+                                            <div
+                                                class="post-content pt-2 background-section z-index-1 d-flex flex-column">
+
+                                                <h4 class="text-black">Name Here</h4>
+                                                <p class="text-black-50">Designation</p>
+                                            </div>
+                                        </div>
+
+                                    </article>
+
+
+                                    <article
+                                        class="col-lg-2 col-md-4 col-6 dsn-item-post grid-item over-hidden p-relative has-border-radius">
+
+                                        <div class="box-content">
+                                            <div class="w-100">
+                                                <div
+                                                    class="box-image w-100  over-hidden before-z-index dsn-swiper-parallax-transform p-relative">
+                                                    <img src="assets/img/fifth-column/team/1.jpg"
+                                                        class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                                </div>
+                                            </div>
+
+                                            <div
+                                                class="post-content pt-2 background-section z-index-1 d-flex flex-column">
+
+                                                <h4 class="text-black">Name Here</h4>
+                                                <p class="text-black-50">Designation</p>
+                                            </div>
+                                        </div>
+
+                                    </article>
+                                    <article
+                                        class="col-lg-2 col-md-4 col-6 dsn-item-post grid-item over-hidden p-relative has-border-radius ">
+
+                                        <div class="box-content">
+                                            <div class="w-100">
+                                                <div
+                                                    class="box-image w-100  over-hidden before-z-index dsn-swiper-parallax-transform p-relative">
+                                                    <img src="assets/img/fifth-column/team/2.jpg"
+                                                        class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                                </div>
+                                            </div>
+
+                                            <div
+                                                class="post-content pt-2 background-section z-index-1 d-flex flex-column">
+
+                                                <h4 class="text-black">Name Here</h4>
+                                                <p class="text-black-50">Designation</p>
+                                            </div>
+                                        </div>
+
+                                    </article>
+                                    <article
+                                        class="col-lg-2 col-md-4 col-6 dsn-item-post grid-item over-hidden p-relative has-border-radius ">
+
+                                        <div class="box-content">
+                                            <div class="w-100">
+                                                <div
+                                                    class="box-image w-100  over-hidden before-z-index dsn-swiper-parallax-transform p-relative">
+                                                    <img src="assets/img/fifth-column/team/3.jpg"
+                                                        class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                                </div>
+                                            </div>
+
+                                            <div
+                                                class="post-content pt-2 background-section z-index-1 d-flex flex-column">
+
+                                                <h4 class="text-black">Name Here</h4>
+                                                <p class="text-black-50">Designation</p>
+                                            </div>
+                                        </div>
+
+                                    </article>
+                                    <article
+                                        class="col-lg-2 col-md-4 col-6 dsn-item-post grid-item over-hidden p-relative has-border-radius ">
+
+                                        <div class="box-content">
+                                            <div class="w-100">
+                                                <div
+                                                    class="box-image w-100  over-hidden before-z-index dsn-swiper-parallax-transform p-relative">
+                                                    <img src="assets/img/fifth-column/team/4.jpg"
+                                                        class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                                </div>
+                                            </div>
+
+                                            <div
+                                                class="post-content pt-2 background-section z-index-1 d-flex flex-column">
+
+                                                <h4 class="text-black">Name Here</h4>
+                                                <p class="text-black-50">Designation</p>
+                                            </div>
+                                        </div>
+
+                                    </article>
+                                    <article
+                                        class="col-lg-2 col-md-4 col-6 dsn-item-post grid-item over-hidden p-relative has-border-radius ">
+
+                                        <div class="box-content">
+                                            <div class="w-100">
+                                                <div
+                                                    class="box-image w-100  over-hidden before-z-index dsn-swiper-parallax-transform p-relative">
+                                                    <img src="assets/img/fifth-column/team/5.jpg"
+                                                        class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                                </div>
+                                            </div>
+
+                                            <div
+                                                class="post-content pt-2 background-section z-index-1 d-flex flex-column">
+
+                                                <h4 class="text-black">Name Here</h4>
+                                                <p class="text-black-50">Designation</p>
+                                            </div>
+                                        </div>
+
+                                    </article>
+                                    <article
+                                        class="col-lg-2 col-md-4 col-6 dsn-item-post grid-item over-hidden p-relative has-border-radius">
+
+                                        <div class="box-content">
+                                            <div class="w-100">
+                                                <div
+                                                    class="box-image w-100  over-hidden before-z-index dsn-swiper-parallax-transform p-relative">
+                                                    <img src="assets/img/fifth-column/team/1.jpg"
+                                                        class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                                </div>
+                                            </div>
+
+                                            <div
+                                                class="post-content pt-2 background-section z-index-1 d-flex flex-column">
+
+                                                <h4 class="text-black">Name Here</h4>
+                                                <p class="text-black-50">Designation</p>
+                                            </div>
+                                        </div>
+
+                                    </article>
+                                    <article
+                                        class="col-lg-2 col-md-4 col-6 dsn-item-post grid-item over-hidden p-relative has-border-radius ">
+
+                                        <div class="box-content">
+                                            <div class="w-100">
+                                                <div
+                                                    class="box-image w-100  over-hidden before-z-index dsn-swiper-parallax-transform p-relative">
+                                                    <img src="assets/img/fifth-column/team/2.jpg"
+                                                        class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                                </div>
+                                            </div>
+
+                                            <div
+                                                class="post-content pt-2 background-section z-index-1 d-flex flex-column">
+
+                                                <h4 class="text-black">Name Here</h4>
+                                                <p class="text-black-50">Designation</p>
+                                            </div>
+                                        </div>
+
+                                    </article>
+
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- ========== Team ========== -->
+                <!-- <section class="dsn-team pb-70 background-section">
+
+
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-12 team-item d-flex align-items-end">
+                                <div class="box-img">
+                                    <img class="cover-bg-img" src="assets/img/fifth-column/about.jpg" alt="">
+                                </div>
+
+                            </div>
+
+
+                        </div>
+                    </div>
+                </section> -->
+                <!-- ========== End Team ========== -->
+
+
+
+
+
+
+                <section class="next-page pt-30 pb-0">
+                    <!-- <div class="container">
+                        <div class="tob-box d-flex justify-content-between align-items-end border-bottom pb-20 mb-20">
+                            <h2 class="title text-upper">DREAM. DESIGN. DO. </h2>
+
+                            <div class="dsn-btn dsn-btn-shape d-flex">
+
+                                <a class="button background-main v-light effect-ajax" href="#">
+                                    <span class="title-btn p-relative  z-index-1 heading-color"
+                                        data-animate-text="Let's talk!">
+                                        <span>Let's talk!</span>
+                                    </span>
+                                </a>
+
+                                <span class="icon background-main v-light">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                                        <path
+                                            d="M328 96h24v288h-48V177.9L81 401l-17 17-33.9-34 17-17 223-223H64V96h264z">
+                                        </path>
+                                    </svg>
+                                </span>
+
+                            </div>
+                        </div>
+                    </div> -->
+
+                    <div class="container over-hidden">
+                        <div class="bottom-box row">
+                            <div class="col-lg-4 col-md-6 col-12 d-flex gap-10 justify-content-between flex-wrap">
+                                <div>
+                                    <h4 class="sm-title-block p-relative mb-10 text-upper">About Us</h4>
+                                    <p>Fifth Column is a contextually driven, collaborative design practice based
+                                        in Vadodara, Gujarat.</p>
+                                </div>
+                                
+                            </div>
+
+                            <div class="col-lg-3 offset-lg-1 col-md-6 col-12">
+                                <div class="footer-links">
+                                    <h4 class="sm-title-block p-relative mb-20 text-upper">
+                                        Useful Links</h4>
+                                    <ul class="gap-2 d-grid grid-lg-2 ps-0">
+                                        <li class="">
+                                            <a href="index.html">Home</a>
+                                        </li>
+                                        <li class="">
+                                            <a href="studio.html">Studio</a>
+                                        </li>
+                                        <!-- <li class="">
+                                            <a href="process.html">Process</a>
+                                        </li> -->
+                                        <li class="">
+                                            <a href="work.html">Works</a>
+                                        </li>
+                                        <li class="">
+                                            <a href="blog.html">Blogs</a>
+                                        </li>
+                                        <li class="">
+                                            <a href="contact.html">Contact</a>
+                                        </li>
+
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- <div class="info-item">
+                                            <h6 class="mb-10">Call Info</h6>
+                                            <a class="text-upper" href="tel:+91-9558757846">+91-9558757846</a>
+                                        </div> -->
+                            <div class="col-lg-4 col-md-6 col-12">
+                                <h4 class="sm-title-block p-relative mb-20 text-upper">Contact Info</h4>
+                                <div class="info-item mb-20">
+                                    <h6 class="mb-1">Email Address</h6>
+                                    <a class="" href="mailto:mail@fifthcolumn.in">mail@fifthcolumn.in</a>
+                                </div>
+                                
+                                <div class="info-item">
+                                    <div class="footer-socials">
+                                        <!-- <h6 class="mb-10">Socials Links</h6> -->
+                                        <ul class="dsn-socials box-social ps-0">
+                                            <li>
+                                                <a href="https://www.instagram.com/fifthcolumn_india" target="_blank"
+                                                    >
+                                                    <i class="fab fa-instagram" aria-hidden="true"></i> <span>IN</span>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="https://www.linkedin.com/company/14636574/admin/feed/posts/"
+                                                    target="_blank" >
+                                                    <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                                                    <span>LI</span>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="https://www.facebook.com/FifthColumdesign" target="_blank"
+                                                    >
+                                                    <i class="fab fa-facebook-f" aria-hidden="true"></i> <span>FB</span>
+                                                </a>
+                                            </li>
+                                        </ul>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="container">
+                        <hr>
+                        <footer class="footer-personal">
+                            <div class="row align-items-center">
+                                <!-- <div class="links col-xl-4 col-lg-6">
+                                    <ul class="d-flex">
+                                        <li><a href="index.html">Home</a></li>
+                                        <li><a href="people.html">About</a></li>
+                                        <li><a href="portfolio.html">Potfolio</a></li>
+                                        <li><a href="contact.html">Contact</a></li>
+                                        <li><a href="blog.html">Blogs</a></li>
+                                    </ul>
+                                </div> -->
+
+                                <div
+                                    class="col-xl-6 col-lg-6 dsn-logo main-logo d-flex align-items-center justify-content-start">
+                                    <!-- <div class="main-logo">
+                                        <a href="#" class="custom-logo-link main-brand effect-ajax">
+                                            <img class="custom-logo logo-light" src="assets/img/fifth-column/logo.png"
+                                                alt="">
+                                            <img class="custom-logo logo-dark" src="assets/img/fifth-column/logo.png"
+                                                alt="">
+                                        </a>
+                                    </div> -->
+
+                                    <p class="over-hidden mb-0">
+                                        ©
+                                        <script>document.write(new Date().getFullYear())</script> <a
+                                            href="index.html">Fifth Column</a>.
+
+                                    </p>
+                                </div>
+
+                                <div class="copyright text-lg-end text-start col-xl-6 col-lg-6">
+                                    <p class="over-hidden mb-0">
+                                        Powered by
+                                        <a href="https://www.barodaweb.com/" class="link-hover"
+                                            data-hover-text="Barodaweb | The E-catalogue Designer"
+                                            target="_blank">Barodaweb | The E-catalogue Designer </a>
+                                    </p>
+                                </div>
+                            </div>
+                        </footer>
+                    </div>
+
+                    <!-- <div class="container">
+
+                        <div class="footer-logo-bottom">
+                            <a href="#main_root" class="w-100">
+                                <img class="w-100" src="assets/img/fifth-column/logo-footer.jpg" alt="">
+                            </a>
+                        </div>
+                    </div> -->
+                </section>
+
+            </div>
+
+
+        </div>
+
+    </main>
+
+    <!-- whatsapp icon  -->
+    <!-- WhatsApp Floating Icon -->
+    <a href="#" class="whatsapp-float" target="_blank">
+        <img src="assets/img/fifth-column/whatsapp.png" alt="WhatsApp" />
+    </a>
+
+    <!-- whatsapp icon  -->
+
+    <!-- ========== Cursor ========== -->
+    <!-- <div id="dsn_cursor" class="ball"></div>
+    <div id="dsn_cursor_inner" class="ball"></div> -->
+    <!-- ========== End Cursor ========== -->
+    <!-- <script src="assets/css/bootstrap/bootstrap.bundle.min.js"></script> -->
+    <script src="assets/js/jquery-3.7.1.min.js"></script>
+    <script src="assets/js/plugins.min.js"></script>
+    <script src="assets/js/plugins/dsn-grid.min.js"></script>
+    <script src="assets/js/custom.js"></script>
+</body>
+
+</html>

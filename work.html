@@ -1,0 +1,941 @@
+<!doctype html>
+<html class="no-js" lang="">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+    <link rel="icon" href="assets/img/fifth-column/favicon.jpg" sizes="32x32">
+
+    <title>Fifth Column</title>
+    <link rel="stylesheet" href="assets/css/bootstrap/bootstrap.min.css">
+    <link href="assets/css/plugins.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body class="v-light dsn-ajax">
+
+    <!-- <div class="page-loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <img src="assets/img/fifth-column/logo.png">
+            </div>
+            <a href="#" class="loader-btn">Open Webiste</a>
+        </div>
+    </div> -->
+
+    <div id="dsn_preloader" class="preloader">
+
+        <div class="logo-box v-middle">
+            <h3 class="title text-upper"><img src="assets/img/fifth-column/preloader-img.png" class=""
+                    alt="fifth column"></h3>
+        </div>
+
+        <div class="bg-load background-section d-flex align-items-end dsn-bg-pattern bg-offset ">
+            <svg class="dsn-separator-bottom dsn-icon-assistant-color" width="100%" height="100%" viewbox="0 0 100 10"
+                preserveaspectratio="none">
+                <path class="path-anim separator__path" data-dsn-to="M 0 0 C 40 0 55 0 100 0 L 0 0 Z"
+                    vector-effect="non-scaling-stroke" d="M 0 0 C 40 16 75 10 100 0 L 0 0 Z"></path>
+            </svg>
+        </div>
+
+    </div>
+
+    <svg width="0" height="0" class="p-absolute hidden">
+        <defs>
+            <filter id="buttonFilter">
+                <fegaussianblur in="SourceGraphic" stddeviation="5" result="blur">
+                </fegaussianblur>
+                <fecolormatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 19 -9"
+                    result="buttonFilter"></fecolormatrix>
+                <fecomposite in="SourceGraphic" in2="buttonFilter" operator="atop">
+                </fecomposite>
+                <feblend in="SourceGraphic" in2="buttonFilter"></feblend>
+            </filter>
+        </defs>
+    </svg>
+
+    <main id="main_root" class="main-root">
+
+        <!-- ========== Menu ========== -->
+        <header id="site_menu_header" class="pos-rel">
+            <div class="container">
+                <div class="site-header filter-none">
+                    <div class="main-logo">
+                        <a href="index.html" class="custom-logo-link main-brand " rel="home" aria-current="page">
+                            <img src="assets/img/fifth-column/logo.png" class="custom-logo logo-light"
+                                alt="fifth column">
+                            <img src="assets/img/fifth-column/logo.png" class="custom-logo logo-dark"
+                                alt="fifth column">
+                        </a>
+                    </div>
+                    <nav class="main-navigation ">
+                        <div class="menu-cover-title header-container dsn-container">MENU</div>
+                        <ul id="" class="primary-nav h2">
+                            <!-- <li class="nav-item ">
+                                <a title="Home" href="index.html">
+                                    <span class="overflow">Home</span>
+                                </a>
+                            </li> -->
+                            <li class="nav-item ">
+                                <a title="Studio" href="studio.html">
+                                    <span class="overflow">Studio</span>
+                                </a>
+                            </li>
+                            <!-- <li class="nav-item ">
+                                <a title="Process" href="process.html">
+                                    <span class="overflow">Process</span>
+                                </a>
+                            </li> -->
+                            <li class="nav-item has-sub-menu">
+                                <a title="Works" href="javascript:void(0)">
+                                    <span class="overflow">Works</span>
+                                </a>
+                            </li>
+                            <li class="nav-item ">
+                                <a title="Contact" href="contact.html">
+                                    <span class="overflow">Contact</span>
+                                </a>
+                            </li>
+                        </ul>
+
+                    </nav>
+                    <div id="navbar_toggle" class="navbar-toggle">
+                        <div class="toggle-icon">
+                            <div class="toggle-line"></div>
+                            <div class="toggle-line"></div>
+                            <div class="toggle-line"></div>
+                        </div>
+                        <div class="toggle-text">
+                            <div class="text-menu">Menu</div>
+                            <div class="text-open">Open</div>
+                            <div class="text-close">Close</div>
+                        </div>
+                    </div>
+                    <div class="bg-load background-main"></div>
+
+                    <svg width="100%" height="100%" viewbox="0 0 100 100" preserveaspectratio="none"
+                        class="bg-load dsn-svg-transition">
+                        <path vector-effect="non-scaling-stroke" d="M 0 100 V 100 Q 50 100 100 100 V 100 z"></path>
+                    </svg>
+                </div>
+            </div>
+        </header>
+        <!-- ========== End Menu ========== -->
+        <!-- <header class="header-page dsn-header-animation pb-30 pt-30 p-relative border-bottom">
+
+            <div class="p-relative container pb-50 pt-50 dsn-hero-parallax-title h-100">
+                <div class="p-relative d-flex align-items-center w-100  h-100 ">
+
+                    <div class="box-content w-100 text-center z-index-1">
+
+                        <h1 class="title text-upper">Our Work</h1>
+
+                        <div class="breadcrumbs mt-30">
+                            <a class="text-upper" href="#">Home</a>
+                            <span class="breadcrumbs_delimiter"></span>
+                            <span class="theme-color text-upper">Our Work</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+</header> -->
+
+        <div id="dsn-scrollbar">
+
+
+
+            <div id="page_wrapper" class="wrapper">
+
+                <!-- <div class="nav-button pb-0">
+                    <div class="container">
+                        <div class="section-title d-flex flex-column">
+                            <div class="breadcrumbs mt-30 ">
+                                <span class="theme-color text-upper">Recent Projects</span>
+                            </div>
+                        </div>
+                    </div>
+                </div> -->
+
+
+                
+
+
+                <section class="dsn-cards-post section-padding background-section project-sec pt-80">
+                    <div class="container root-posts has-filter">
+                        <div class="dsn-filtering z-index-1 p-relative w-100 mb-60 pt-0 pb-20 border-bottom">
+
+                            <div class="row w-100">
+                                <div class="section-title col-lg-3">
+                                    <!-- <h2 class="title ">Our Work</h2> -->
+                                    <div class="breadcrumbs">
+                                        <!-- <a class="text-upper" href="#">Home</a>
+                                        <span class="breadcrumbs_delimiter px-3"> / </span>
+                                        <span class="theme-color text-upper">Our Work</span>
+                                        <span class="breadcrumbs_delimiter px-3"> / </span> -->
+                                        <span class="theme-color text-upper">Recent Projects</span>
+                                    </div>
+                                </div>
+                                <div class="filtering-t col-lg-9">
+                                    <div class="filtering-wrap w-100">
+                                        <div class="filtering w-100">
+                                            <div class="container text-end pe-0">
+                                                <button class="active" type="button">
+                                                    All
+                                                </button>
+                                                <button type="button" class="dsn-filter-category-architecture"
+                                                    data-filter=".architecture, .category-architecture">
+                                                    Architecture
+                                                </button>
+                                                <button type="button" class="dsn-filter-category-interior"
+                                                    data-filter=".interior, .category-interior">
+                                                    Interior
+                                                </button>
+                                                <button type="button" class="sm-title-block dsn-filter-category-urban"
+                                                    data-filter=".urban, .category-urban">Urban
+                                                </button>
+                                                <!-- <button type="button" class="sm-title-block dsn-filter-category-master-planning"
+                                                    data-filter=".master-planning, .category-master-planning">Master Planning
+                                                </button> -->
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                        </div>
+                        <!-- row dsn-posts hover-box-item dsn-isotope use-filter v-dark-head -->
+                        <div class="dsn-posts dsn-post-type-cards box-image-normal row dsn-isotope use-filter v-dark-head"
+                            data-dsn-gap="30px 0px">
+
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius architecture">
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative "
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/architecture/architecture-5.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>Football Stadium | Competition entry</h4>
+                                        <p>Kotor, Montenegro, 2023</p>
+                                    </div>
+                                </a>
+                            </article>
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius architecture">
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative "
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/architecture/architecture-6.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>Intermodal Station (IMS) | Competition</h4>
+                                        <p>Katra, Jammu & Kashmir, 2023</p>
+                                    </div>
+                                </a>
+                            </article>
+
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius architecture">
+
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative"
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/architecture/architecture-1.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>Corporate House | Office building</h4>
+                                        <p>Ahmedabad, 2022</p>
+                                    </div>
+
+                                </a>
+
+
+                            </article>
+
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius architecture">
+
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative "
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/architecture/architecture-2.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>Artists' Workshop | Institutional facility</h4>
+                                        <p>Vadodara, 2022</p>
+                                    </div>
+                                </a>
+                            </article>
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius architecture">
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative "
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/architecture/architecture-7.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>Public Zoo and CITES Center | Competition entry</h4>
+                                        <p>Berane, Montenegro, 2022</p>
+                                    </div>
+                                </a>
+                            </article>
+
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius architecture">
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative "
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/architecture/architecture-3.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>Commercial hub | Work, Retail and Leisure</h4>
+                                        <p>Vadodara, 2021</p>
+                                    </div>
+                                </a>
+                            </article>
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius architecture">
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative "
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/architecture/architecture-4.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>Cricket Pavilion | Sports facility</h4>
+                                        <p>Chhani, Vadodara, 2021</p>
+                                    </div>
+                                </a>
+                            </article>
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius architecture">
+
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative "
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/architecture/architecture-14.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>Private Pavilion</h4>
+                                        <p>Ampad, Vadodara, 2021</p>
+                                    </div>
+                                </a>
+
+                            </article>
+
+
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius architecture">
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative "
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/architecture/architecture-8.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>Architectural Proposal | Daman Airport</h4>
+                                        <p>Daman, 2020</p>
+                                    </div>
+                                </a>
+                            </article>
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius architecture">
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative "
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/architecture/architecture-9.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>National Level Architectural Design Idea for Jails</h4>
+                                        <p>Daman, 2020</p>
+                                    </div>
+                                </a>
+                            </article>
+
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius interior">
+
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative "
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/interiors/interiors-1.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>Tirth Villa | Residential interiors</h4>
+                                        <p>Vadodara, 2020</p>
+                                    </div>
+                                </a>
+
+                            </article>
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius interior">
+
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative "
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/interiors/interiors-8.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>Keystone Skyvillas | Sample interiors</h4>
+                                        <p>Vadodara, 2020</p>
+                                    </div>
+                                </a>
+
+                            </article>
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius architecture">
+
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative "
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/architecture/architecture-10.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>Abode by the ravines | Residence</h4>
+                                        <p>Ampad, Vadodara, 2019</p>
+                                    </div>
+                                </a>
+
+                            </article>
+
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius interior">
+
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative "
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/interiors/interiors-2.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>Green Acres | Residential interiors</h4>
+                                        <p>Vadodara, 2019</p>
+                                    </div>
+                                </a>
+
+                            </article>
+
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius interior">
+
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative "
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/interiors/interiors-3.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>Chinar Wood | Residential interiors</h4>
+                                        <p>Vadodara, 2019</p>
+                                    </div>
+                                </a>
+
+                            </article>
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius urban">
+
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative "
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/urban/urban-3.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>Vyara Tourism Development Plan</h4>
+                                        <p>Surat, 2019</p>
+                                    </div>
+                                </a>
+
+                            </article>
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius architecture">
+
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative "
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/architecture/architecture-13.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>Schott Glass | Office building</h4>
+                                        <p>Jambusar, 2019</p>
+                                    </div>
+                                </a>
+
+                            </article>
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius urban">
+
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative "
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/urban/urban-4.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>Vadodara Street Furniture</h4>
+                                        <p>Vadodara, 2018</p>
+                                    </div>
+                                </a>
+
+                            </article>
+
+
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius urban">
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative "
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/urban/urban-1.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>Madan Mahal Heritage and Eco Zone</h4>
+                                        <p>Jabalpur, 2017</p>
+                                    </div>
+                                </a>
+
+                            </article>
+
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius architecture urban">
+
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative "
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/architecture/architecture-11.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>National War Memorial</h4>
+                                        <p>New Delhi, 2016</p>
+                                    </div>
+                                </a>
+
+                            </article>
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius interior">
+
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative "
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/interiors/interiors-4.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>Atyacham Foodbox | Office interiors</h4>
+                                        <p>Chennai, 2016</p>
+                                    </div>
+                                </a>
+
+                            </article>
+
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius architecture">
+
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative "
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/architecture/architecture-12.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>Corporate division | Office building</h4>
+                                        <p>Vadodara, 2016</p>
+                                    </div>
+                                </a>
+
+                            </article>
+
+
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius interior">
+
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative "
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/interiors/interiors-6.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>Spring Exotica | Residential interiors</h4>
+                                        <p>Vadodara, 2016</p>
+                                    </div>
+                                </a>
+
+                            </article>
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius interior">
+
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative "
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/interiors/interiors-7.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>Prapti Group | Office interiors</h4>
+                                        <p>Vadodara, 2016</p>
+                                    </div>
+                                </a>
+
+                            </article>
+
+
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius architecture">
+
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative "
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/architecture/architecture-15.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>Private residence</h4>
+                                        <p>Talsat, Vadodara, 2016</p>
+                                    </div>
+                                </a>
+
+                            </article>
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius interior">
+
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative "
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/interiors/interiors-5.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>Spring Retreat 4 | Sample interiors</h4>
+                                        <p>Vadodara, 2015</p>
+                                    </div>
+                                </a>
+
+                            </article>
+                            <article
+                                class="col-xl-3 col-lg-4 col-md-6 col-12 dsn-item-post grid-item over-hidden p-relative has-border-radius urban">
+
+                                <a href="work-detail.html" class="box-content position-relative all-projects">
+                                    <div class="img-cat w-100 aspect-ratio-46-25 onhover-overlay">
+                                        <div class="box-image-bg w-100 over-hidden h-260 before-z-index dsn-swiper-parallax-transform p-relative "
+                                            data-overlay="0">
+                                            <img src="assets/img/fifth-column/projects/urban/urban-2.jpg"
+                                                class="cover-bg-img dsn-swiper-parallax-transform" alt="" />
+                                        </div>
+                                    </div>
+                                    <div class="project-content">
+                                        <h4>Velocite | a recumbent trike</h4>
+                                        <p>Chennai, 2014</p>
+                                    </div>
+                                </a>
+
+                            </article>
+
+
+
+                        </div>
+
+                    </div>
+                </section>
+
+
+                <section class="next-page pt-30 pb-0">
+                    <!-- <div class="container">
+                        <div class="tob-box d-flex justify-content-between align-items-end border-bottom pb-20 mb-20">
+                            <h2 class="title text-upper">DREAM. DESIGN. DO. </h2>
+
+                            <div class="dsn-btn dsn-btn-shape d-flex">
+
+                                <a class="button background-main v-light effect-ajax" href="#">
+                                    <span class="title-btn p-relative  z-index-1 heading-color"
+                                        data-animate-text="Let's talk!">
+                                        <span>Let's talk!</span>
+                                    </span>
+                                </a>
+
+                                <span class="icon background-main v-light">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                                        <path
+                                            d="M328 96h24v288h-48V177.9L81 401l-17 17-33.9-34 17-17 223-223H64V96h264z">
+                                        </path>
+                                    </svg>
+                                </span>
+
+                            </div>
+                        </div>
+                    </div> -->
+
+                    <div class="container over-hidden">
+                        <div class="bottom-box row">
+                            <div class="col-lg-4 col-md-6 col-12 d-flex gap-10 justify-content-between flex-wrap">
+                                <div>
+                                    <h4 class="sm-title-block p-relative mb-10 text-upper">About Us</h4>
+                                    <p>Fifth Column is a contextually driven, collaborative design practice based
+                                        in Vadodara, Gujarat.</p>
+                                </div>
+
+                            </div>
+
+                            <div class="col-lg-3 offset-lg-1 col-md-6 col-12">
+                                <div class="footer-links">
+                                    <h4 class="sm-title-block p-relative mb-20 text-upper">
+                                        Useful Links</h4>
+                                    <ul class="gap-2 d-grid grid-lg-2 ps-0">
+                                        <li class="">
+                                            <a href="index.html">Home</a>
+                                        </li>
+                                        <li class="">
+                                            <a href="studio.html">Studio</a>
+                                        </li>
+                                        <!-- <li class="">
+                                            <a href="process.html">Process</a>
+                                        </li> -->
+                                        <li class="">
+                                            <a href="work.html">Works</a>
+                                        </li>
+                                        <li class="">
+                                            <a href="blog.html">Blogs</a>
+                                        </li>
+                                        <li class="">
+                                            <a href="contact.html">Contact</a>
+                                        </li>
+
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <!-- <div class="info-item">
+                                            <h6 class="mb-10">Call Info</h6>
+                                            <a class="text-upper" href="tel:+91-9558757846">+91-9558757846</a>
+                                        </div> -->
+                            <div class="col-lg-4 col-md-6 col-12">
+                                <h4 class="sm-title-block p-relative mb-20 text-upper">Contact Info</h4>
+                                <div class="info-item mb-20">
+                                    <h6 class="mb-1">Email Address</h6>
+                                    <a class="" href="mailto:mail@fifthcolumn.in">mail@fifthcolumn.in</a>
+                                </div>
+
+                                <div class="info-item">
+                                    <div class="footer-socials">
+                                        <!-- <h6 class="mb-10">Socials Links</h6> -->
+                                        <ul class="dsn-socials box-social ps-0">
+                                            <li>
+                                                <a href="https://www.instagram.com/fifthcolumn_india" target="_blank"
+                                                    >
+                                                    <i class="fab fa-instagram" aria-hidden="true"></i> <span>IN</span>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="https://www.linkedin.com/company/14636574/admin/feed/posts/"
+                                                    target="_blank" >
+                                                    <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                                                    <span>LI</span>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="https://www.facebook.com/FifthColumdesign" target="_blank"
+                                                    >
+                                                    <i class="fab fa-facebook-f" aria-hidden="true"></i> <span>FB</span>
+                                                </a>
+                                            </li>
+                                        </ul>
+
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="container">
+                        <hr>
+                        <footer class="footer-personal">
+                            <div class="row align-items-center">
+                                <!-- <div class="links col-xl-4 col-lg-6">
+                                    <ul class="d-flex">
+                                        <li><a href="index.html">Home</a></li>
+                                        <li><a href="people.html">About</a></li>
+                                        <li><a href="portfolio.html">Potfolio</a></li>
+                                        <li><a href="contact.html">Contact</a></li>
+                                        <li><a href="blog.html">Blogs</a></li>
+                                    </ul>
+                                </div> -->
+
+                                <div
+                                    class="col-xl-6 col-lg-6 dsn-logo main-logo d-flex align-items-center justify-content-start">
+                                    <!-- <div class="main-logo">
+                                        <a href="#" class="custom-logo-link main-brand effect-ajax">
+                                            <img class="custom-logo logo-light" src="assets/img/fifth-column/logo.png"
+                                                alt="">
+                                            <img class="custom-logo logo-dark" src="assets/img/fifth-column/logo.png"
+                                                alt="">
+                                        </a>
+                                    </div> -->
+
+                                    <p class="over-hidden mb-0">
+                                        ©
+                                        <script>document.write(new Date().getFullYear())</script> <a
+                                            href="index.html">Fifth Column</a>.
+
+                                    </p>
+                                </div>
+
+                                <div class="copyright text-lg-end text-start col-xl-6 col-lg-6">
+                                    <p class="over-hidden mb-0">
+                                        Powered by
+                                        <a href="https://www.barodaweb.com/" class="link-hover"
+                                            data-hover-text="Barodaweb | The E-catalogue Designer"
+                                            target="_blank">Barodaweb | The E-catalogue Designer </a>
+                                    </p>
+                                </div>
+                            </div>
+                        </footer>
+                    </div>
+
+                    <!-- <div class="container">
+
+                        <div class="footer-logo-bottom">
+                            <a href="#main_root" class="w-100">
+                                <img class="w-100" src="assets/img/fifth-column/logo-footer.jpg" alt="">
+                            </a>
+                        </div>
+                    </div> -->
+                </section>
+
+            </div>
+
+
+        </div>
+
+    </main>
+
+    <!-- whatsapp icon  -->
+    <!-- WhatsApp Floating Icon -->
+    <a href="#" class="whatsapp-float" target="_blank">
+        <img src="assets/img/fifth-column/whatsapp.png" alt="WhatsApp" />
+    </a>
+
+    <!-- whatsapp icon  -->
+
+    <!-- ========== Cursor ========== -->
+    <!-- <div id="dsn_cursor" class="ball"></div>
+    <div id="dsn_cursor_inner" class="ball"></div> -->
+    <!-- ========== End Cursor ========== -->
+    <!-- <script src="assets/css/bootstrap/bootstrap.bundle.min.js"></script> -->
+    <script src="assets/js/jquery-3.7.1.min.js"></script>
+    <script src="assets/js/plugins.min.js"></script>
+    <script src="assets/js/plugins/dsn-grid.min.js"></script>
+    <script src="assets/js/custom.js"></script>
+    <!-- <script>
+        document.querySelectorAll('.dsn-filtering button').forEach(btn => {
+            btn.addEventListener('click', function () {
+
+                // button active state
+                document.querySelectorAll('.dsn-filtering button')
+                    .forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+
+                const filterAttr = this.getAttribute('data-filter');
+
+                const filters = filterAttr === '*'
+                    ? []
+                    : filterAttr.split(',').map(f => f.trim().replace('.', ''));
+
+                document.querySelectorAll('.dsn-item-post').forEach(item => {
+
+                    // Always keep items visible
+                    item.style.display = 'block';
+
+                    if (filters.length === 0) {
+                        // ALL
+                        item.classList.add('is-active');
+                        item.classList.remove('is-inactive');
+                    } else {
+                        const match = filters.some(cls => item.classList.contains(cls));
+
+                        if (match) {
+                            item.classList.add('is-active');
+                            item.classList.remove('is-inactive');
+                        } else {
+                            item.classList.remove('is-active');
+                            item.classList.add('is-inactive');
+                        }
+                    }
+                });
+            });
+        });
+    </script> -->
+
+
+</body>
+
+</html>
